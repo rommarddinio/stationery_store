@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-configuration PUBLIC
+        "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+        "http://www.hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+
+<hibernate-configuration>
+    <session-factory>
+        <property name="hibernate.connection.driver_class">org.postgresql.Driver</property>
+        <property name="hibernate.connection.url">jdbc:postgresql://localhost:5432/Shop</property>
+        <property name="hibernate.connection.username">postgres</property>
+        <property name="hibernate.connection.password">28022006</property>
+        <property name="hibernate.current_session_context_class">thread</property>
+
+        <mapping class="org.example.Models.Entities.Category"/>
+        <mapping class="org.example.Models.Entities.Fabric"/>
+        <mapping class="org.example.Models.Entities.CharacteristicValue"/>
+        <mapping class="org.example.Models.Entities.CharacteristicType"/>
+        <mapping class="org.example.Models.Entities.Sale"/>
+        <mapping class="org.example.Models.Entities.Characteristic"/>
+        <mapping class="org.example.Models.Entities.Product"/>
+        <mapping class="org.example.Models.Entities.PriceHistory"/>
+        <mapping class="org.example.Models.Entities.Role"/>
+        <mapping class="org.example.Models.Entities.User"/>
+        <mapping class="org.example.Models.Entities.Status"/>
+        <mapping class="org.example.Models.Entities.Order"/>
+        <mapping class="org.example.Models.Entities.ProductOrder"/>
+        <mapping class="org.example.Models.Entities.Cart"/>
+    </session-factory>
+</hibernate-configuration>

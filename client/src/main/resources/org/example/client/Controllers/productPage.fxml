@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.chart.CategoryAxis?>
+<?import javafx.scene.chart.LineChart?>
+<?import javafx.scene.chart.NumberAxis?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="productPane" prefHeight="720.0" prefWidth="1080.0" style="-fx-background-color: oldlace;" xmlns="http://javafx.com/javafx/17.0.14" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.client.Controllers.ProductPage">
+   <children>
+      <Button fx:id="back" layoutX="40.0" layoutY="107.0" mnemonicParsing="false" onAction="#switchToMainMenu" onDragEntered="#switchColor" onDragExited="#backColor" onMouseEntered="#switchColor" onMouseExited="#backColor" prefHeight="26.0" prefWidth="103.0" style="-fx-background-color: oldlace;" text="Назад">
+         <font>
+            <Font name="Century Gothic" size="12.0" />
+         </font></Button>
+      <AnchorPane fx:id="bar" prefHeight="100.0" prefWidth="1080.0" style="-fx-background-color: rgb(245, 142, 83);">
+         <children>
+            <Button fx:id="exitAccount" contentDisplay="TOP" layoutX="990.0" layoutY="15.0" mnemonicParsing="false" onAction="#switchToAccountMenu" prefHeight="70.0" prefWidth="70.0" style="-fx-background-color: beige; -fx-background-radius: 35;">
+               <font>
+                  <Font size="14.0" />
+               </font>
+               <graphic>
+                  <ImageView fitHeight="38.0" fitWidth="38.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../images/user.png" />
+                     </image>
+                  </ImageView>
+               </graphic>
+            </Button>
+            <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#ffdcae" height="70.0" layoutX="14.0" layoutY="15.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" style="-fx-arc-height: 70; -fx-arc-width: 70;" width="200.0" />
+            <Label layoutX="44.0" layoutY="25.0" prefHeight="50.0" prefWidth="152.0" text="NOTED!">
+               <font>
+                  <Font name="Castellar" size="35.0" />
+               </font>
+            </Label>
+            <TextField fx:id="searchField" layoutX="246.0" layoutY="31.0" prefHeight="40.0" prefWidth="423.0" promptText="Введите название товара" style="-fx-background-color: rgb(212, 99, 55);">
+               <font>
+                  <Font name="Century Gothic" size="16.0" />
+               </font>
+            </TextField>
+            <Button layoutX="669.0" layoutY="22.0" mnemonicParsing="false" onAction="#switchToSearchMenu" onMouseEntered="#switchColor" onMouseExited="#backColor" prefHeight="55.0" prefWidth="44.0" style="-fx-background-color: rgb(245, 142, 83);">
+               <graphic>
+                  <ImageView fitHeight="40.0" fitWidth="45.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../images/лупа.png" />
+                     </image>
+                  </ImageView>
+               </graphic>
+            </Button>
+            <Button fx:id="exitAccount1" contentDisplay="TOP" layoutX="910.0" layoutY="15.0" mnemonicParsing="false" onAction="#switchToCartMenu" onMouseEntered="#switchColor" onMouseExited="#backColor" prefHeight="70.0" prefWidth="70.0" style="-fx-background-color: rgb(245, 142, 83); -fx-background-radius: 35;">
+               <font>
+                  <Font size="14.0" />
+               </font>
+               <graphic>
+                  <ImageView fitHeight="40.0" fitWidth="39.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../images/cart.png" />
+                     </image>
+                  </ImageView>
+               </graphic>
+            </Button>
+            <Rectangle fx:id="darkRectangle2" fill="#000000a6" height="100.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="1080.0" />
+         </children>
+      </AnchorPane>
+      <AnchorPane layoutY="680.0" prefHeight="40.0" prefWidth="1080.0" style="-fx-background-color: rgb(245, 142, 83);">
+         <children>
+            <Label layoutX="485.0" layoutY="8.0" prefHeight="25.0" prefWidth="110.0" text="BSUIR, 2025">
+               <font>
+                  <Font name="Century Gothic" size="20.0" />
+               </font>
+            </Label>
+         </children>
+      </AnchorPane>
+      <ScrollPane fx:id="scrollPane" hbarPolicy="NEVER" layoutX="40.0" layoutY="140.0" prefHeight="520.0" prefWidth="1001.0" style="-fx-background-color: transparent;" styleClass="viewport" stylesheets="@../help.css" vbarPolicy="NEVER">
+        <content>
+          <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="950.0" prefWidth="1000.0" style="-fx-background-color: transparent; -fx-border-color: white; -fx-border-radius: 15;">
+               <children>
+                  <AnchorPane prefHeight="400.0" prefWidth="1000.0" style="-fx-background-color: transparent; -fx-border-radius: 15; -fx-border-color: gray;">
+                     <children>
+                        <ImageView fx:id="mainImage" fitHeight="350" fitWidth="350" layoutX="38.0" layoutY="25.0" pickOnBounds="true" preserveRatio="true" />
+                        <Label fx:id="mainName" layoutX="442.0" layoutY="25.0" prefHeight="54.0" prefWidth="500.0" style="-fx-background-color: rgb(245, 142, 83); -fx-background-radius: 5;">
+                           <font>
+                              <Font name="System Bold" size="26.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="characteristicsLabel" alignment="TOP_LEFT" layoutX="442.0" layoutY="94.0" prefHeight="202.0" prefWidth="500.0">
+                           <font>
+                              <Font name="System Bold" size="20.0" />
+                           </font>
+                        </Label>
+                        <Button layoutX="451.0" layoutY="344.0" mnemonicParsing="false" onAction="#addToCart" onMouseEntered="#switchColor" onMouseExited="#backColor" prefHeight="26.0" prefWidth="152.0" style="-fx-background-color: oldlace; -fx-border-color: rgb(245, 142, 83);" text="Добавить в корзину">
+                           <font>
+                              <Font name="Century Gothic" size="12.0" />
+                           </font>
+                        </Button>
+                        <Button fx:id="priceHistoryButton" layoutX="649.0" layoutY="344.0" mnemonicParsing="false" onAction="#showPriceHistory" onMouseEntered="#switchColor" onMouseExited="#backColor" prefHeight="26.0" prefWidth="152.0" style="-fx-background-color: oldlace; -fx-border-color: rgb(245, 142, 83);" text="История цены">
+                           <font>
+                              <Font name="Century Gothic" size="12.0" />
+                           </font>
+                        </Button>
+                     </children>
+                  </AnchorPane>
+                  <HBox fx:id="hbox1" layoutY="440.0" prefHeight="250.0" prefWidth="1000.0" />
+                  <HBox fx:id="hbox2" layoutY="700.0" prefHeight="250.0" prefWidth="1000.0" />
+               </children>
+            </AnchorPane>
+        </content>
+      </ScrollPane>
+      <Rectangle fx:id="darkRectangle" fill="#000000a6" height="620.0" layoutY="100.0"  stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="1080.0" />
+      <AnchorPane fx:id="priceHistoryPane" layoutX="190.0" layoutY="70.0" onDragDetected="#closePriceHistory" prefHeight="500.0" prefWidth="700.0" style="-fx-background-color: rgb(255, 255, 255); -fx-background-radius: 6;" visible="false">
+         <children>
+            <LineChart fx:id="priceChart" layoutX="40.0" layoutY="26.0" prefHeight="414.0" prefWidth="618.0">
+               <xAxis>
+                  <CategoryAxis label="Дата" fx:id="xAxis" />
+               </xAxis>
+               <yAxis>
+                  <NumberAxis label="Цена (BYN)" />
+               </yAxis>
+            </LineChart>
+            <Button layoutX="273.0" layoutY="440.0" mnemonicParsing="false" onAction="#closePriceHistory" prefHeight="26.0" prefWidth="152.0" style="-fx-background-color: oldlace; -fx-border-color: rgb(245, 142, 83);" text="Закрыть">
+               <font>
+                  <Font name="Century Gothic" size="12.0" />
+               </font>
+            </Button>
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>

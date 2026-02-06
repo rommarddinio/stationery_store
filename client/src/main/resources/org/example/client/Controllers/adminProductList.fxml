@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.scene.chart.CategoryAxis?>
+<?import javafx.scene.chart.LineChart?>
+<?import javafx.scene.chart.NumberAxis?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="720.0" prefWidth="1080.0" style="-fx-background-color: oldlace;" stylesheets="@../help.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.client.Controllers.AdminProductList">
+   <children>
+      <Button fx:id="addFilters1" layoutX="504.0" layoutY="126.0" mnemonicParsing="false" onAction="#clearFilters" prefHeight="26.0" prefWidth="135.0" style="-fx-background-color: rgb(252, 184, 141); -fx-border-color: rgb(245, 142, 83);" text="Очистить фильтры">
+         <font>
+            <Font name="Century Gothic" size="12.0" />
+         </font>
+      </Button>
+      <TextField fx:id="searchField" focusTraversable="false" layoutX="161.0" layoutY="126.0" prefHeight="26.0" prefWidth="162.0" promptText="Введите название товара">
+         <font>
+            <Font name="Georgia" size="12.0" />
+         </font>
+      </TextField>
+      <Button layoutX="323.0" layoutY="126.0" mnemonicParsing="false" onAction="#updateScene" prefHeight="26.0" prefWidth="26.0" style="-fx-background-color: rgb(245, 142, 83);">
+         <graphic>
+            <ImageView fitHeight="15.0" fitWidth="16.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../images/лупа.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Button fx:id="addFilters" layoutX="362.0" layoutY="126.0" mnemonicParsing="false" onAction="#showFilterWindow" prefHeight="26.0" prefWidth="135.0" style="-fx-background-color: rgb(252, 184, 141); -fx-border-color: rgb(245, 142, 83);" text="Добавить фильтры">
+         <font>
+            <Font name="Century Gothic" size="12.0" />
+         </font>
+      </Button>
+      <Button fx:id="addProduct" layoutX="40.0" layoutY="126.0" mnemonicParsing="false" onAction="#showCreateWindow" prefHeight="26.0" prefWidth="114.0" style="-fx-background-color: oldlace; -fx-border-color: rgb(245, 142, 83);" text="Добавить товар">
+         <font>
+            <Font name="Century Gothic" size="12.0" />
+         </font>
+      </Button>
+      <AnchorPane fx:id="bar" prefHeight="100.0" prefWidth="1080.0" style="-fx-background-color: rgb(245, 142, 83);">
+         <children>
+            <Button fx:id="exitAccount" contentDisplay="TOP" layoutX="990.0" layoutY="15.0" mnemonicParsing="false" onAction="#switchToAccountMenu" prefHeight="70.0" prefWidth="70.0" style="-fx-background-color: beige; -fx-background-radius: 35;">
+               <font>
+                  <Font size="14.0" />
+               </font>
+               <graphic>
+                  <ImageView fitHeight="38.0" fitWidth="38.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../images/user.png" />
+                     </image>
+                  </ImageView>
+               </graphic>
+            </Button>
+            <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#ffdcae" height="70.0" layoutX="14.0" layoutY="15.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" style="-fx-arc-height: 70; -fx-arc-width: 70;" width="200.0" />
+            <Label layoutX="44.0" layoutY="25.0" prefHeight="50.0" prefWidth="152.0" text="NOTED!">
+               <font>
+                  <Font name="Castellar" size="35.0" />
+               </font>
+            </Label>
+         </children>
+      </AnchorPane>
+      <AnchorPane layoutY="680.0" prefHeight="40.0" prefWidth="1080.0" style="-fx-background-color: rgb(245, 142, 83);">
+         <children>
+            <Label layoutX="485.0" layoutY="8.0" prefHeight="25.0" prefWidth="110.0" text="BSUIR, 2025">
+               <font>
+                  <Font name="Century Gothic" size="20.0" />
+               </font>
+            </Label>
+         </children>
+      </AnchorPane>
+      <TableView fx:id="tableView" layoutX="30.0" layoutY="170.0" prefHeight="480.0" prefWidth="1020.0" style="-fx-background-color: white;">
+        <columns>
+          <TableColumn fx:id="id" prefWidth="35.19997787475586" text="ID" />
+          <TableColumn fx:id="photo" minWidth="0.0" prefWidth="87.20001220703125" text="Фото" />
+            <TableColumn fx:id="name" prefWidth="219.2000274658203" text="Название" />
+            <TableColumn fx:id="category" prefWidth="122.4000244140625" text="Категория" />
+            <TableColumn fx:id="fabric" prefWidth="151.7332763671875" text="Производитель" />
+            <TableColumn fx:id="price" prefWidth="61.066650390625" text="Цена" />
+            <TableColumn fx:id="amount" prefWidth="86.93328857421875" text="Количество" />
+            <TableColumn fx:id="deletedStatus" prefWidth="73.066650390625" text="Статус" />
+            <TableColumn fx:id="action" prefWidth="173.8668212890625" text="Действия" />
+        </columns>
+      </TableView>
+      <Rectangle fx:id="darkRectangle" arcHeight="5.0" arcWidth="5.0" fill="#000000a6" height="720.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="1080.0" />
+      <AnchorPane fx:id="updateWindow" layoutX="90.0" layoutY="110.0" prefHeight="500.0" prefWidth="900.0" style="-fx-background-color: white; -fx-background-radius: 15;" visible="false">
+         <children>
+            <ImageView fx:id="image" fitHeight="300.0" fitWidth="300.0" layoutX="70.0" layoutY="79.0" pickOnBounds="true" preserveRatio="true" />
+            <TextField fx:id="nameField" layoutX="457.0" layoutY="69.0" prefHeight="26.0" prefWidth="350.0" />
+            <TextField fx:id="categoryField" layoutX="457.0" layoutY="119.0" prefHeight="26.0" prefWidth="350.0" />
+            <TextField fx:id="priceField" layoutX="457.0" layoutY="219.0" prefHeight="26.0" prefWidth="150.0" />
+            <TextField fx:id="amountField" layoutX="657.0" layoutY="219.0" prefHeight="26.0" prefWidth="150.0" />
+            <TextField fx:id="fabricField" layoutX="457.0" layoutY="169.0" prefHeight="26.0" prefWidth="350.0" />
+            <Label layoutX="457.0" layoutY="49.0" prefHeight="20.0" prefWidth="70.0" text="Название">
+               <font>
+                  <Font name="Georgia" size="14.0" />
+               </font>
+            </Label>
+            <Label layoutX="457.0" layoutY="99.0" prefHeight="20.0" prefWidth="70.0" text="Категория">
+               <font>
+                  <Font name="Georgia" size="14.0" />
+               </font>
+            </Label>
+            <Label layoutX="457.0" layoutY="149.0" prefHeight="20.0" prefWidth="110.0" text="Производитель">
+               <font>
+                  <Font name="Georgia" size="14.0" />
+               </font>
+            </Label>
+            <Label layoutX="457.0" layoutY="199.0" prefHeight="20.0" prefWidth="40.0" text="Цена">
+               <font>
+                  <Font name="Georgia" size="14.0" />
+               </font>
+            </Label>
+            <Label layoutX="657.0" layoutY="199.0" prefHeight="20.0" prefWidth="110.0" text="Количество">
+               <font>
+                  <Font name="Georgia" size="14.0" />
+               </font>
+            </Label>
+            <Label fx:id="ID" layoutX="213.0" layoutY="47.0" prefHeight="18.0" prefWidth="70.0">
+               <font>
+                  <Font name="Georgia" size="14.0" />
+               </font>
+            </Label>
+            <Label fx:id="productID" layoutX="187.0" layoutY="49.0" prefHeight="18.0" prefWidth="26.0" text="ID:">
+               <font>
+                  <Font name="Georgia" size="14.0" />
+               </font>
+            </Label>
+            <Button fx:id="addPhoto" layoutX="143.0" layoutY="409.0" mnemonicParsing="false" onAction="#addPhoto" prefHeight="26.0" prefWidth="152.0" style="-fx-background-color: oldlace; -fx-border-color: rgb(245, 142, 83);" text="Изменить фото">
+               <font>
+                  <Font name="Century Gothic" size="12.0" />
+               </font>
+            </Button>
+            <TableView fx:id="characteristicTable" layoutX="458.0" layoutY="262.0" prefHeight="82.0" prefWidth="322.0">
+              <columns>
+                <TableColumn fx:id="typeColumn" prefWidth="149.60003662109375" text="Тип характеристики" />
+                <TableColumn fx:id="valueColumn" prefWidth="171.19998779296873" text="Значение характеристики" />
+              </columns>
+            </TableView>
+            <Button layoutX="780.0" layoutY="262.0" mnemonicParsing="false" onAction="#addCharacteristic" prefHeight="26.0" prefWidth="26.0" style="-fx-background-color: #2196F3;" text="+" textFill="WHITE" />
+            <Button layoutX="780.0" layoutY="290.0" mnemonicParsing="false" onAction="#deleteCharacteristic" prefHeight="26.0" prefWidth="26.0" style="-fx-background-color: #f44336;" text="🗑" textFill="WHITE" />
+            <Label fx:id="warningText" layoutX="456.0" layoutY="379.0" prefHeight="18.0" prefWidth="322.0" />
+            <Button fx:id="saveButton" layoutX="456.0" layoutY="409.0" mnemonicParsing="false" onAction="#updateProduct" prefHeight="26.0" prefWidth="152.0" style="-fx-background-color: oldlace; -fx-border-color: rgb(245, 142, 83);" text="Сохранить">
+               <font>
+                  <Font name="Century Gothic" size="12.0" />
+               </font>
+            </Button>
+            <Button fx:id="closeButton" layoutX="626.0" layoutY="409.0" mnemonicParsing="false" onAction="#closeUpdateWindow" prefHeight="26.0" prefWidth="152.0" style="-fx-background-color: oldlace; -fx-border-color: rgb(245, 142, 83);" text="Закрыть">
+               <font>
+                  <Font name="Century Gothic" size="12.0" />
+               </font>
+            </Button>
+            <Label layoutX="456.0" layoutY="361.0" text="Статус:">
+               <font>
+                  <Font name="Georgia" size="14.0" />
+               </font>
+            </Label>
+            <Label fx:id="status" layoutX="507.0" layoutY="361.0" prefHeight="16.0" prefWidth="135.0">
+               <font>
+                  <Font name="Georgia" size="14.0" />
+               </font>
+            </Label>
+         </children>
+      </AnchorPane>
+      <AnchorPane fx:id="filterWindow" layoutX="650.0" layoutY="126.0" prefHeight="178.0" prefWidth="390.0" style="-fx-background-color: white; -fx-background-radius: 15;" visible="false">
+         <children>
+            <ChoiceBox fx:id="categoryChoice" layoutX="28.0" layoutY="22.0" prefWidth="150.0" style="-fx-background-color: white; -fx-border-color: gray;" />
+            <ChoiceBox fx:id="fabricChoice" layoutX="221.0" layoutY="22.0" prefWidth="150.0" style="-fx-background-color: white; -fx-border-color: gray;" />
+            <TextField fx:id="minPrice" layoutX="27.0" layoutY="75.0" style="-fx-border-color: gray;" />
+            <TextField fx:id="maxPrice" layoutX="221.0" layoutY="75.0" style="-fx-border-color: gray;" />
+            <CheckBox fx:id="straightOrder" layoutX="28.0" layoutY="133.0" mnemonicParsing="false" text="А - Я" />
+            <CheckBox fx:id="reverseOrder" layoutX="93.0" layoutY="133.0" mnemonicParsing="false" text="Я - А" />
+            <Label layoutX="28.0" layoutY="6.0" text="Категория">
+               <font>
+                  <Font name="Georgia" size="12.0" />
+               </font>
+            </Label>
+            <Label layoutX="222.0" layoutY="6.0" text="Производитель">
+               <font>
+                  <Font name="Georgia" size="12.0" />
+               </font>
+            </Label>
+            <Label layoutX="28.0" layoutY="57.0" text="Минимальная цена">
+               <font>
+                  <Font name="Georgia" size="12.0" />
+               </font>
+            </Label>
+            <Label layoutX="221.0" layoutY="57.0" text="Максимальная цена">
+               <font>
+                  <Font name="Georgia" size="12.0" />
+               </font>
+            </Label>
+            <Label layoutX="28.0" layoutY="117.0" text="Сортировка">
+               <font>
+                  <Font name="Georgia" size="12.0" />
+               </font>
+            </Label>
+            <Button fx:id="saveButton1" layoutX="179.0" layoutY="128.0" mnemonicParsing="false" onAction="#updateScene" prefHeight="26.0" prefWidth="87.0" style="-fx-background-color: oldlace; -fx-border-color: rgb(245, 142, 83);" text="Применить">
+               <font>
+                  <Font name="Century Gothic" size="12.0" />
+               </font>
+            </Button>
+            <Button fx:id="closeButton1" layoutX="280.0" layoutY="128.0" mnemonicParsing="false" onAction="#closeFilterWindow" prefHeight="26.0" prefWidth="87.0" style="-fx-background-color: oldlace; -fx-border-color: rgb(245, 142, 83);" text="Закрыть">
+               <font>
+                  <Font name="Century Gothic" size="12.0" />
+               </font>
+            </Button>
+         </children></AnchorPane>
+      <AnchorPane fx:id="priceHistoryPane" layoutX="200.0" layoutY="80.0" onDragDetected="#closePriceHistory" prefHeight="500.0" prefWidth="700.0" style="-fx-background-color: rgb(255, 255, 255); -fx-background-radius: 6;" visible="false">
+         <children>
+            <LineChart fx:id="priceChart" layoutX="40.0" layoutY="26.0" prefHeight="414.0" prefWidth="618.0">
+               <xAxis>
+                  <CategoryAxis label="Дата" fx:id="xAxis" />
+               </xAxis>
+               <yAxis>
+                  <NumberAxis label="Цена (BYN)" />
+               </yAxis>
+            </LineChart>
+            <Button layoutX="273.0" layoutY="440.0" mnemonicParsing="false" onAction="#closePriceHistory" prefHeight="26.0" prefWidth="152.0" style="-fx-background-color: oldlace; -fx-border-color: rgb(245, 142, 83);" text="Закрыть">
+               <font>
+                  <Font name="Century Gothic" size="12.0" />
+               </font>
+            </Button>
+         </children>
+      </AnchorPane>
+   </children>
+   <styleClass>
+      <String fx:value="table-row-cell" />
+      <String fx:value="column-header" />
+   </styleClass>
+</AnchorPane>

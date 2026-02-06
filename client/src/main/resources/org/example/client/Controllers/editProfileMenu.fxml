@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="631.0" prefWidth="500.0" style="-fx-background-color: oldlace;" xmlns="http://javafx.com/javafx/17.0.14" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.client.Controllers.EditProfileMenu">
+   <children>
+      <TextField fx:id="firstnameField" layoutX="100.0" layoutY="129.0" prefHeight="30.0" prefWidth="300.0" promptText="Введите имя">
+         <font>
+            <Font name="Georgia" size="12.0" />
+         </font>
+      </TextField>
+      <TextField fx:id="phoneField" layoutX="100.0" layoutY="249.0" prefHeight="30.0" prefWidth="300.0" promptText="Введите мобильный телефон">
+         <font>
+            <Font name="Georgia" size="12.0" />
+         </font>
+      </TextField>
+      <Rectangle fill="#f58e53" height="100.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" width="500.0" />
+      <Label layoutX="102.0" layoutY="409.0" prefHeight="18.0" prefWidth="114.0" text="Старый пароль">
+         <font>
+            <Font name="Georgia" size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="102.0" layoutY="349.0" prefHeight="18.0" prefWidth="60.0" text="Логин">
+         <font>
+            <Font name="Georgia" size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="102.0" layoutY="289.0" prefHeight="18.0" prefWidth="114.0" text="Почтовый адрес">
+         <font>
+            <Font name="Georgia" size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="102.0" layoutY="229.0" prefHeight="18.0" prefWidth="144.0" text="Мобильный телефон">
+         <font>
+            <Font name="Georgia" size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="102.0" layoutY="169.0" prefHeight="18.0" prefWidth="65.0" text="Фамилия">
+         <font>
+            <Font name="Georgia" size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="102.0" layoutY="109.0" prefHeight="18.0" prefWidth="33.0" text="Имя">
+         <font>
+            <Font name="Georgia" size="14.0" />
+         </font>
+      </Label>
+      <Button fx:id="readyButton" layoutX="121.0" layoutY="553.0" mnemonicParsing="false" onAction="#updateUser" prefHeight="40.0" prefWidth="108.0" style="-fx-background-color: rgb(245, 142, 83);" text="ГОТОВО">
+         <font>
+            <Font name="System Bold" size="17.0" />
+         </font>
+      </Button>
+      <Label alignment="CENTER" contentDisplay="CENTER" layoutX="100.0" layoutY="35.0" prefHeight="32.0" prefWidth="300.0" text="Редактировать профиль">
+         <font>
+            <Font name="Palatino Linotype" size="25.0" />
+         </font>
+      </Label>
+      <TextField fx:id="lastnameField" layoutX="100.0" layoutY="189.0" prefHeight="30.0" prefWidth="300.0" promptText="Введите фамилию">
+         <font>
+            <Font name="Georgia" size="12.0" />
+         </font>
+      </TextField>
+      <TextField fx:id="mailField" layoutX="100.0" layoutY="309.0" prefHeight="30.0" prefWidth="300.0" promptText="Введите почтовый адрес">
+         <font>
+            <Font name="Georgia" size="12.0" />
+         </font>
+      </TextField>
+      <TextField fx:id="loginField" layoutX="100.0" layoutY="369.0" prefHeight="30.0" prefWidth="300.0" promptText="Введите логин">
+         <font>
+            <Font name="Georgia" size="12.0" />
+         </font>
+      </TextField>
+      <Label fx:id="warningText" layoutX="140.0" layoutY="491.0" prefHeight="18.0" prefWidth="220.0" textFill="RED" />
+      <Button layoutX="271.0" layoutY="553.0" mnemonicParsing="false" onAction="#switchToAccountMenu" prefHeight="40.0" prefWidth="108.0" style="-fx-background-color: rgb(245, 142, 83);" text="ЗАКРЫТЬ">
+         <font>
+            <Font name="System Bold" size="17.0" />
+         </font>
+      </Button>
+      <Label layoutX="102.0" layoutY="469.0" prefHeight="18.0" prefWidth="114.0" text="Новый пароль">
+         <font>
+            <Font name="Georgia" size="14.0" />
+         </font>
+      </Label>
+      <PasswordField fx:id="passwordField" layoutX="100.0" layoutY="429.0" prefHeight="26.0" prefWidth="300.0" promptText="Введите старый пароль">
+         <font>
+            <Font name="Georgia" size="12.0" />
+         </font>
+      </PasswordField>
+      <PasswordField fx:id="newPasswordField" layoutX="100.0" layoutY="489.0" prefHeight="26.0" prefWidth="300.0" promptText="Введите новый пароль">
+         <font>
+            <Font name="Georgia" size="12.0" />
+         </font>
+      </PasswordField>
+   </children>
+</AnchorPane>

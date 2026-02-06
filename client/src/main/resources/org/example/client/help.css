@@ -1,0 +1,22 @@
+.table-row-cell:empty {
+    -fx-background-color: transparent;
+}
+
+.table-view .column-header {
+    -fx-background-color: rgb(245, 142, 83);
+}
+
+.anchor-pane {
+    -fx-background-color: white;
+    -fx-background-radius: 15;
+}
+
+.choice-box {
+    -fx-background-color: white;
+    -fx-border-color:gray;
+}
+
+.scroll-pane .viewport {
+    -fx-background-color: white;
+    -fx-background-radius: 15;
+}

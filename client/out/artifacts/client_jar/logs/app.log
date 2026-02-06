@@ -1,0 +1,98 @@
+2025-05-24 23:50:39 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Начато создание графика сумм покупок по дням (последние 7 дней)
+2025-05-24 23:50:39 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Отправка запроса на получение всех заказов
+2025-05-24 23:50:39 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Получено 47 заказов
+2025-05-24 23:50:39 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - График сумм покупок по дням успешно создан
+2025-05-24 23:50:40 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Начато создание горизонтального столбчатого графика
+2025-05-24 23:50:40 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Отправка запроса на получение топ продуктов
+2025-05-24 23:50:40 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Получено топ 9 продуктов
+2025-05-24 23:50:40 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Горизонтальный столбчатый график успешно создан и добавлен на панель
+2025-05-24 23:50:41 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Начато создание круговой диаграммы распределения заказов по категориям товаров
+2025-05-24 23:50:41 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Отправка запроса на получение всех заказов продуктов
+2025-05-24 23:50:41 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Получено 62 записей о заказах продуктов
+2025-05-24 23:50:41 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Круговая диаграмма успешно создана
+2025-05-25 23:03:35 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Начато создание графика сумм покупок по дням (последние 7 дней)
+2025-05-25 23:03:35 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Отправка запроса на получение всех заказов
+2025-05-25 23:03:35 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Получено 48 заказов
+2025-05-25 23:03:35 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - График сумм покупок по дням успешно создан
+2025-05-25 23:03:36 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Начато создание горизонтального столбчатого графика
+2025-05-25 23:03:36 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Отправка запроса на получение топ продуктов
+2025-05-25 23:03:36 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Получено топ 9 продуктов
+2025-05-25 23:03:36 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Горизонтальный столбчатый график успешно создан и добавлен на панель
+2025-05-25 23:03:37 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Начато создание круговой диаграммы распределения заказов по категориям товаров
+2025-05-25 23:03:37 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Отправка запроса на получение всех заказов продуктов
+2025-05-25 23:03:37 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Получено 64 записей о заказах продуктов
+2025-05-25 23:03:37 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Круговая диаграмма успешно создана
+2025-05-25 23:03:38 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Начато создание горизонтального столбчатого графика
+2025-05-25 23:03:38 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Отправка запроса на получение топ продуктов
+2025-05-25 23:03:38 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Получено топ 9 продуктов
+2025-05-25 23:03:38 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Горизонтальный столбчатый график успешно создан и добавлен на панель
+2025-05-25 23:03:38 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Начато создание графика сумм покупок по дням (последние 7 дней)
+2025-05-25 23:03:38 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Отправка запроса на получение всех заказов
+2025-05-25 23:03:38 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Получено 48 заказов
+2025-05-25 23:03:38 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - График сумм покупок по дням успешно создан
+2025-05-25 23:03:43 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Начато создание круговой диаграммы распределения заказов по категориям товаров
+2025-05-25 23:03:43 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Отправка запроса на получение всех заказов продуктов
+2025-05-25 23:03:43 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Получено 64 записей о заказах продуктов
+2025-05-25 23:03:43 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Круговая диаграмма успешно создана
+2025-05-25 23:03:45 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Переключение на меню администратора
+2025-05-25 23:03:45 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Меню администратора успешно загружено
+2025-05-28 23:34:04 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Начато создание графика сумм покупок по дням (последние 7 дней)
+2025-05-28 23:34:04 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Отправка запроса на получение всех заказов
+2025-05-28 23:34:04 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Получено 39 заказов
+2025-05-28 23:34:04 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - График сумм покупок по дням успешно создан
+2025-05-28 23:34:05 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Начато создание горизонтального столбчатого графика
+2025-05-28 23:34:05 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Отправка запроса на получение топ продуктов
+2025-05-28 23:34:05 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Получено топ 9 продуктов
+2025-05-28 23:34:05 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Горизонтальный столбчатый график успешно создан и добавлен на панель
+2025-05-28 23:41:43 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Переключение на меню администратора
+2025-05-28 23:41:43 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Меню администратора успешно загружено
+2025-05-29 09:52:51 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Начато создание графика сумм покупок по дням (последние 7 дней)
+2025-05-29 09:52:51 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Отправка запроса на получение всех заказов
+2025-05-29 09:52:51 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Получено 41 заказов
+2025-05-29 09:52:51 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - График сумм покупок по дням успешно создан
+2025-05-29 09:52:52 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Начато создание горизонтального столбчатого графика
+2025-05-29 09:52:52 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Отправка запроса на получение топ продуктов
+2025-05-29 09:52:52 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Получено топ 10 продуктов
+2025-05-29 09:52:52 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Горизонтальный столбчатый график успешно создан и добавлен на панель
+2025-05-29 09:52:53 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Начато создание круговой диаграммы распределения заказов по категориям товаров
+2025-05-29 09:52:53 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Отправка запроса на получение всех заказов продуктов
+2025-05-29 09:52:53 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Получено 53 записей о заказах продуктов
+2025-05-29 09:52:53 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Круговая диаграмма успешно создана
+2025-05-29 09:52:54 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Переключение на меню администратора
+2025-05-29 09:52:54 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Меню администратора успешно загружено
+2025-06-03 18:04:13 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Начато создание графика сумм покупок по дням (последние 7 дней)
+2025-06-03 18:04:13 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Отправка запроса на получение всех заказов
+2025-06-03 18:04:13 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Получено 42 заказов
+2025-06-03 18:04:13 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - График сумм покупок по дням успешно создан
+2025-06-03 18:04:14 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Начато создание горизонтального столбчатого графика
+2025-06-03 18:04:14 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Отправка запроса на получение топ продуктов
+2025-06-03 18:04:15 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Получено топ 10 продуктов
+2025-06-03 18:04:15 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Горизонтальный столбчатый график успешно создан и добавлен на панель
+2025-06-03 18:04:16 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Начато создание графика сумм покупок по дням (последние 7 дней)
+2025-06-03 18:04:16 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Отправка запроса на получение всех заказов
+2025-06-03 18:04:16 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Получено 42 заказов
+2025-06-03 18:04:16 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - График сумм покупок по дням успешно создан
+2025-06-03 18:04:17 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Начато создание горизонтального столбчатого графика
+2025-06-03 18:04:17 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Отправка запроса на получение топ продуктов
+2025-06-03 18:04:17 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Получено топ 10 продуктов
+2025-06-03 18:04:17 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Горизонтальный столбчатый график успешно создан и добавлен на панель
+2025-06-03 18:04:18 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Начато создание круговой диаграммы распределения заказов по категориям товаров
+2025-06-03 18:04:18 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Отправка запроса на получение всех заказов продуктов
+2025-06-03 18:04:19 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Получено 55 записей о заказах продуктов
+2025-06-03 18:04:19 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Круговая диаграмма успешно создана
+2025-06-03 18:04:26 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Переключение на меню администратора
+2025-06-03 18:04:26 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Меню администратора успешно загружено
+2025-06-03 18:04:31 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Начато создание горизонтального столбчатого графика
+2025-06-03 18:04:31 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Отправка запроса на получение топ продуктов
+2025-06-03 18:04:31 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Получено топ 10 продуктов
+2025-06-03 18:04:31 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Горизонтальный столбчатый график успешно создан и добавлен на панель
+2025-06-03 18:04:33 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Начато создание графика сумм покупок по дням (последние 7 дней)
+2025-06-03 18:04:33 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Отправка запроса на получение всех заказов
+2025-06-03 18:04:33 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Получено 42 заказов
+2025-06-03 18:04:33 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - График сумм покупок по дням успешно создан
+2025-06-03 18:04:34 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Начато создание горизонтального столбчатого графика
+2025-06-03 18:04:34 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Отправка запроса на получение топ продуктов
+2025-06-03 18:04:34 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Получено топ 10 продуктов
+2025-06-03 18:04:34 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Горизонтальный столбчатый график успешно создан и добавлен на панель
+2025-06-03 18:04:43 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Переключение на меню администратора
+2025-06-03 18:04:43 [JavaFX Application Thread] INFO  org.example.client.Controllers.AdminStatistics - Меню администратора успешно загружено
